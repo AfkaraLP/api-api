@@ -1,0 +1,9 @@
+[package]
+name = "api_api"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+actix-web = "4.12.1"
+reqwest = "0.12.28"
+url = "2.5.7"
